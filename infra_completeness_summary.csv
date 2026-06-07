@@ -1,0 +1,17 @@
+region,area_sqkm,score,label,health_count,hospital_count,clinic_count,pharmacy_count,health_density,power_count,hydro_count,thermal_count,operational_mw,airport_count
+Greater Accra,3699.3,3,Complete (3 of 3),819.0,19.0,59.0,267.0,22.14,5.0,0,5.0,75.2,1.0
+Western,14258.3,3,Complete (3 of 3),109.0,3.0,6.0,21.0,0.76,7.0,1.0,6.0,911.8,1.0
+Northern,24849.3,3,Complete (3 of 3),92.0,8.0,7.0,60.0,0.37,1.0,1.0,0,0,1.0
+Bono,11646.9,3,Complete (3 of 3),34.0,1.0,2.0,2.0,0.29,1.0,1.0,0,0,1.0
+Ashanti,24379.4,2,Moderate (2 of 3),155.0,14.0,9.0,11.0,0.64,0,0,0,0,1.0
+Eastern,18965.8,2,Moderate (2 of 3),107.0,7.0,9.0,23.0,0.56,2.0,2.0,0,1157.8,0
+Upper East,8622.3,2,Moderate (2 of 3),39.0,3.0,7.0,16.0,0.45,1.0,1.0,0,0,0
+Upper West,19033.5,2,Moderate (2 of 3),32.0,1.0,2.0,5.0,0.17,0,0,0,0,1.0
+Volta,9825.1,1,Partial (1 of 3),191.0,6.0,7.0,22.0,1.94,0,0,0,0,0
+Central,9663.5,1,Partial (1 of 3),142.0,3.0,18.0,27.0,1.47,0,0,0,0,0
+Oti,11066.0,1,Partial (1 of 3),55.0,1.0,7.0,2.0,0.5,0,0,0,0,0
+Western North,10074.8,1,Partial (1 of 3),40.0,0,0,5.0,0.4,0,0,0,0,0
+Ahafo,5195.0,1,Partial (1 of 3),34.0,1.0,0,2.0,0.65,0,0,0,0,0
+Bono East,23256.4,1,Partial (1 of 3),27.0,3.0,0,1.0,0.12,0,0,0,0,0
+Savannah,35863.0,1,Partial (1 of 3),15.0,0,0,4.0,0.04,0,0,0,0,0
+Northern East,9074.6,1,Partial (1 of 3),5.0,0,0,3.0,0.06,0,0,0,0,0
